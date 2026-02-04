@@ -1,0 +1,294 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;;
+}
+
+div{
+  width: 20%;
+  height: 90vh;
+  /* background-color: #f2f2f0; */
+  border: 1px solid black;
+  border-radius: 30px;
+  /* box-shadow: 0 0 10px rgb(255, 241, 241); */
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px;
+  /* gap: 2rem; */
+  
+  .one{
+    width: 90%;
+    height: 30%;
+    background-color: #e2ded8;
+    border: none;
+    border-radius: 15px;
+    padding: 10px;
+
+    .one1{
+      width: 100%;
+      height: 100%;
+      background-color: #bdb6ad;
+      border: none;
+      border-radius: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: row;
+      
+      
+
+      .right{
+        width: 30%;
+        height: 100%;
+        /* background-color: aqua; */
+        border: none;
+        border-radius: 0;
+        /* border-right:2px solid black ; */
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 0;
+
+
+        span{
+          margin: 3rem;
+        }
+
+
+        .right1{
+          width: 100%;
+          height: 20%;
+          border-radius: 0;
+          border: 0;
+          border-top:2px solid black ;
+        }
+      }
+
+      .left{
+        width: 70%;
+        height: 100%;
+        /* background-color: aquamarine; */
+        border: none;
+        border-radius: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 0;
+
+
+        .leftt{
+          width: 100%;
+          height: 80%;
+          border-radius: 0;
+          border: 0;
+          border-left:2px solid black ;
+
+          .text{
+            width: 100%;
+            height: 20%;
+            border: none;
+            border-radius: 0;
+            display: flex;
+            flex-direction:row;
+            justify-content: space-between;
+            padding: 0;
+          }
+
+          .degree{
+            width: 100%;
+            height: 80%;
+            border: none;
+            border-radius: 0;
+            display: flex;
+            flex-direction:row;
+            justify-content: center;
+            align-items: center;
+            padding: 0;
+            font-size: xx-large;
+          }
+        }
+
+
+        .left1{
+          width: 100%;
+          height: 20%;
+          border-radius: 0;
+          border: 0;
+          border-top:2px solid black ;
+          border-left:2px solid black ;
+          display: flex;
+          flex-direction: row;
+          justify-content: space-between;
+          align-items: center;
+
+        }
+        }
+      }
+
+    }
+  }
+
+  .two{
+    width: 85%;
+    height: 10%;
+    /* background-color: coral; */
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+
+    .two1{
+      width: 100%;
+      height: 30%;
+      /* background-color: aquamarine; */
+      border: none;
+      border-radius: 0;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+
+
+
+      .circle{
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;    
+            border: 1px solid #2E2E2E;
+            background-color: #E3E3E3;
+            color: #111111;
+            font-size: 20px;
+            cursor: pointer;
+          }
+    }
+
+      .two2{
+        width: 100%;
+        height: 50%;
+        /* background-color: lightcoral; */
+        border: none;
+        border-radius: 0;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+
+      .mostatel{
+        width: 80px;
+        height: 40px;
+        border-radius: 10%;
+        border: 1px solid #2E2E2E;
+        background-color: #E3E3E3;
+        color: #111111;
+        font-size: 24px;
+        font-weight: bold;
+        cursor: pointer;
+      }
+      }
+  }
+
+  .three{
+    width: 90%;
+    height: 20%;
+    /* background-color: lightblue; */
+    border: none;
+    border-radius: 0;
+    padding: 0;
+
+
+    .three1{
+      width: 100%;
+      height: 50%;
+      /* background-color: lightsteelblue; */
+      border: none;
+      border-radius: 0;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+      .three2{
+        width: 100%;
+        height: 50%;
+        /* background-color: lightcyan; */
+        border: none;
+        border-radius: 0;
+       display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      }
+
+      .mostatel1{
+        width: 90px;
+        height: 40px;
+        border-radius: 10%;
+        border: 1px solid #2E2E2E;
+        background-color: #E3E3E3;
+        color: #111111;
+        font-size: 24px;
+        font-weight: 400;
+        cursor: pointer;
+      }
+  }
+
+  .four{
+    width: 100%;
+    height: 20%;
+    /* background-color: lightgreen; */
+    border: none;
+    border-radius: 0;
+    padding: 0;
+
+    .four1{
+      width: 100%;
+      height: 50%;
+      /* background-color: lightseagreen; */
+      border: none;
+      border-radius: 0;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+      .four2{
+        width: 100%;
+        height: 50%;
+        /* background-color: lightyellow; */
+        border: none;
+        border-radius: 0;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+      }
+
+      .mostatel2{
+        width: 100px;
+        height: 40px;
+        border-radius: 10%;
+        border: 1px solid #2E2E2E;
+        background-color: #E3E3E3;
+        color: #111111;
+        font-size: 24px;
+        font-weight:400;
+        cursor: pointer;
+      }
+  }
+
